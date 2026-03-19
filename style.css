@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: #0f0;
+  font-family: 'Courier New', monospace;
+  height: 100vh;
+  overflow: hidden;
+  background-image: 
+    radial-gradient(circle, rgba(0,255,0,0.05) 0%, transparent 70%);
+  background-size: 100% 100%;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 700px;
+  background: rgba(0,0,0,0.85);
+  border: 2px solid #0f0;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 0 30px #0f0;
+}
+
+h1 {
+  text-align: center;
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0;
+  margin: 0 0 20px;
+  font-size: 2.5rem;
+  letter-spacing: 4px;
+}
+
+.warning {
+  color: #f00;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  text-shadow: 0 0 5px #f00;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  background: #111;
+  color: #0f0;
+  border: 1px solid #0f0;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  font-family: 'Courier New', monospace;
+}
+
+input::placeholder { color: #0a0; }
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #0f0;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+button:hover { background: #0c0; box-shadow: 0 0 20px #0f0; }
+button:disabled { background: #333; color: #555; cursor: not-allowed; }
+
+#status {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 1.4rem;
+  min-height: 40px;
+}
+
+.loader {
+  display: none;
+  border: 8px solid #111;
+  border-top: 8px solid #0f0;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  animation: spin 1.2s linear infinite;
+  margin: 30px auto;
+}
+
+@keyframes spin { 
+  0% { transform: rotate(0deg); } 
+  100% { transform: rotate(360deg); } 
+}
+
+#log {
+  background: #000;
+  border: 1px solid #0a0;
+  height: 280px;
+  overflow-y: auto;
+  padding: 15px;
+  font-size: 1rem;
+  margin-top: 20px;
+  border-radius: 5px;
+  display: none;
+}
+
+.line { margin: 4px 0; }
+.success { color: #0f0; font-weight: bold; }
+.fail    { color: #555; }
+.error   { color: #f44; }
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #0a0;
+}
